@@ -1,0 +1,8 @@
+{
+  "domain": "mail.example.com",
+  "mx": ["10 mx1.example.com."],
+  "txt": ["v=spf1 include:_spf.resend.com include:_spf.google.com ~all"],
+  "dmarc_txt": ["v=DMARC1; p=quarantine; rua=mailto:dmarc@example.com; pct=100"],
+  "dkim_selector": "resend",
+  "dkim_txt": ["v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCexample"]
+}

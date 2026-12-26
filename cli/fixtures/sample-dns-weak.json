@@ -1,0 +1,11 @@
+{
+  "domain": "broken.example.com",
+  "mx": [],
+  "txt": [
+    "v=spf1 include:a.example.com +all",
+    "v=spf1 include:b.example.com ~all"
+  ],
+  "dmarc_txt": [],
+  "dkim_selector": "s1",
+  "dkim_txt": []
+}
