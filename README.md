@@ -23,17 +23,12 @@ python3 cli/email_dns_audit.py --fixture cli/fixtures/sample-dns-good.json
 PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s cli/tests -v
 ```
 
-## Lite (Free MIT) vs. Complete Audit Pack (2026)
+## Live Web Scanner & Remote MCP Endpoint
 
-| Included | Lite (This Repo — Free MIT) | [Complete Audit Pack (2026)](https://windseed.app/seo-deliverability-kit) |
-| --- | :---: | :---: |
-| `seo_audit.py` + `email_dns_audit.py` CLIs (stdlib Python) | Yes | Yes |
-| Offline test fixtures + unit tests | Yes | Yes |
-| Audit checklist items | 20 starter checks | **165 checks** (120 Technical SEO + 45 Email Deliverability) |
-| 14-day domain warmup schedule CSV | — | Yes (14 rows) |
-| Offline interactive HTML audit workbook (auto-save + CSV export) | — | Yes |
-| 10 copy-paste production templates (`robots.txt`, Cloudflare security headers, JSON-LD, DMARC rollout, 301 migration, CWV, bulk-sender guide, client summary) | — | Yes |
-| Instant ZIP delivery (no account wall) | Git clone | **[$21.75 launch ($29 regular w/ `WELCOME25`)](https://windseed.app/seo-deliverability-kit)** |
+Run these same SEO & email DNS checks without cloning, or connect them directly inside Claude Code / Cursor:
+
+- **Free Remote MCP Server (no API key)**: https://mcp.windtask.com/ (`https://mcp.windtask.com/mcp`)
+- **Automated SaaS Pricing & Audit Desk (TeardownDesk)**: https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=seo_email_cli_lite
 
 > Informational reference tooling only. Confirm final DNS, security header, and migration changes in staging before updating production domains.
 
