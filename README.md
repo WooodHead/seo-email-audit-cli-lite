@@ -28,7 +28,18 @@ PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s cli/tests -v
 Run these same SEO & email DNS checks without cloning, or connect them directly inside Claude Code / Cursor:
 
 - **Free Remote MCP Server (no API key)**: https://mcp.windtask.com/ (`https://mcp.windtask.com/mcp`)
-- **Automated SaaS Pricing & Audit Desk (TeardownDesk)**: https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=seo_email_cli_lite
+- **Automated SaaS Pricing & Audit Desk (TeardownDesk)**: https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=seo_email_cli_lite (custom `$20` competitor pack / `$100` full teardown)
+- **Full 165-Check SEO & Email Deliverability Pack ($29 instant ZIP)**: https://audit.windtask.com/email-deliverability
+- **MarketScope Remote MCP (2 free calls/day, no key · $19 pack / $19/mo)**: https://marketscope.windseed.app/#pricing — query 475k+ digital products (52 stores), 31.6k SaaS pricing pages, and 8M+ app store records.
+- **Bulk Data APIs on Apify Store**: https://apify.com/windseed/saas-pricing-traffic-intelligence · **Niche Database ($9)**: https://windseed.app/niche-database
+
+## Partner Tools
+
+Disclosure: links below are partner links that help fund this free open-source tool at no extra cost to you.
+
+- [Mailcoach](https://windseed.app/go/mailcoach?surface=github&placement=readme) — affordable email newsletters, drips, and transactional sends on your own domain.
+- [Firecrawl](https://windseed.app/go/firecrawl?surface=github&placement=readme) — turn websites and sitemaps into clean Markdown for SEO and LLM audits.
+- [Flare](https://windseed.app/go/flare?surface=github&placement=readme) — lightweight error tracking and alerting for shipping SaaS teams.
 
 > Informational reference tooling only. Confirm final DNS, security header, and migration changes in staging before updating production domains.
 
